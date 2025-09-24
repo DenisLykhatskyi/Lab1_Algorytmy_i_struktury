@@ -1,0 +1,2 @@
+# Lab1_Algorytmy_i_struktury
+Lab1_Algorytmy_i_struktury
