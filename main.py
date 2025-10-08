@@ -16,21 +16,19 @@ class Stack:
         if not self.is_empty():
             return self._items[-1]
         return None
-        
+
     def top(self):
         return self.peek()
 
     def is_empty(self):
         return len(self._items) == 0
-    
-    def empty(self):
-        return self.is_empty()
 
     def size(self):
         return len(self._items)
-        
+
     def __str__(self):
         return str(self._items)
+
 
 if __name__ == "__main__":
     student_variant = 4
@@ -40,7 +38,10 @@ if __name__ == "__main__":
     for _ in range(stack_size):
         random_number = random.randint(1, 1000)
         initial_stack.push(random_number)
-    
+
+    print(f"Початковий стек, який був створений ({initial_stack.size()}) елементів:") 
+    print(initial_stack)                                                                                                                
+
     even_stack = Stack()
     odd_stack = Stack()
 
@@ -51,7 +52,7 @@ if __name__ == "__main__":
         else:
             odd_stack.push(number)
 
-    print(f"Стек з парними числами ({even_stack.size()} елементів):")
+    print(f"Стек з парними числами ({even_stack.size()}) елементів:")
     print(even_stack)
-    print(f"Стек з непарними числами ({odd_stack.size()} елементів):")
+    print(f"Стек з непарними числами ({odd_stack.size()}) елементів:")
     print(odd_stack)
