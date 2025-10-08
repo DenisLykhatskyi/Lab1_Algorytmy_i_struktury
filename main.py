@@ -53,6 +53,5 @@ if __name__ == "__main__":
 
     print(f"Стек з парними числами ({even_stack.size()} елементів):")
     print(even_stack)
-    print("\n" + "=" * 40 + "\n")
     print(f"Стек з непарними числами ({odd_stack.size()} елементів):")
     print(odd_stack)
